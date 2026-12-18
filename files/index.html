@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141414">
+  <meta name="description" content="Graphic design, motion and visual storytelling by Kevin Okoth.">
+  <title>Kevin Okoth | Creative Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-top"><span>Graphic design</span><span>Portfolio</span></div>
+      <div class="loader-count" aria-hidden="true"><span id="loader-num">0</span><small>%</small></div>
+      <div class="loader-line" aria-hidden="true"><i id="loader-line"></i></div>
+      <p class="visually-hidden" id="loader-status" role="status" aria-live="polite">Loading portfolio, 0 percent</p>
+      <button class="loader-skip" type="button">Skip intro</button>
+    </div>
+  </div>
+  <div class="app">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Kevin Okoth, home"><span class="brand-mark">KO</span><span class="brand-name">Kevin Okoth</span></a>
+      <nav class="top-nav" aria-label="Portfolio sections">
+        <a class="pill" data-page="index" href="index.html" aria-current="page">Home</a>
+        <a class="pill" data-page="about" href="about.html">About</a>
+        <a class="pill" data-page="familiarity" href="familiarity.html">Familiarity</a>
+        <a class="pill" data-page="projects" href="projects.html">Projects</a>
+        <a class="pill" data-page="contacts" href="contacts.html">Contacts</a>
+      </nav>
+      <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>
+    </header>
+    <main class="stage" id="main" tabindex="-1">
+      <section class="page cover-page on" data-theme="dark" aria-label="Portfolio cover">
+        <div class="cover-grid">
+          <div class="cover-copy">
+            <p class="eyebrow">Graphic design portfolio · Nairobi</p>
+            <h1 class="cover-title">Ideas made <em>visible.</em></h1>
+            <p class="cover-role">Graphic designer · Motion · Video · Print</p>
+            <ul class="cover-stats" aria-label="At a glance">
+              <li><strong data-count="orgs">0</strong><span>Organizations</span></li>
+              <li><strong data-count="disciplines">0</strong><span>Disciplines</span></li>
+              <li><strong data-count="print">0</strong><span>Print deliverables</span></li>
+            </ul>
+            <a class="text-link cta-large" href="about.html"><span class="cta-label">Explore the portfolio</span><span class="cta-arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
